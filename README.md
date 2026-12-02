@@ -95,8 +95,12 @@ Based on the dataset's observed performance:
 3. **Build on strong product categories:** Technology and Office Supplies demonstrate stronger profitability than Furniture. Investigate their successful products and sales practices to identify opportunities for sustainable growth.
 
 ## 🖼️ Dashboard Preview
-
-Screenshots of the dashboard will be added here.
+(screenshots/Screenshot (346))
+(screenshots/Screenshot (347))
+(screenshots/Screenshot (348))
+(screenshots/Screenshot (349))
+(screenshots/Screenshot (350))
+(screenshots/Screenshot (351))
 
 ## 👩‍💻 Author
 
