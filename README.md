@@ -36,9 +36,6 @@ It allows users to explore business performance through interactive filters, KPI
 ```text
 Executive-BI-Dashboard/
 │
-├── .streamlit/
-│   └── config.toml
-│
 ├── data/
 │   └── Sample - Superstore.csv
 │
@@ -93,8 +90,6 @@ Based on the dataset's observed performance:
 2. **Evaluate discount strategies:** Analyze transactions with high discounts and negative profits. Adjust discount policies where they appear to reduce profitability without generating sufficient sales value.
 
 3. **Build on strong product categories:** Technology and Office Supplies demonstrate stronger profitability than Furniture. Investigate their successful products and sales practices to identify opportunities for sustainable growth.
-
-## 🖼️ Dashboard Preview
 
 ## 🖼️ Dashboard Preview
 
