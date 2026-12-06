@@ -45,7 +45,7 @@ Executive-BI-Dashboard/
 └── README.md
 ```
 
-## 📊 Dataset
+## Dataset
 
 The project uses the Sample Superstore dataset.
 
