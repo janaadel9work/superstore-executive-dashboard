@@ -1,15 +1,15 @@
 
-# 📊 Superstore Executive Dashboard
+## Superstore Executive Dashboard
 
 An interactive Business Intelligence dashboard built with Python, Streamlit, Pandas, and Plotly to analyze sales performance, profitability, product categories, regional performance, and customer segments.
 
-## 🎯 Project Overview
+## Project Overview
 
 This project transforms the Superstore sales dataset into an interactive executive dashboard.
 
 It allows users to explore business performance through interactive filters, KPI metrics, visualizations, and automatically generated business insights.
 
-## ✨ Features
+## Features
 
 - Interactive sidebar filters for region, category, customer segment, year, and date range.
 - KPI cards for sales, profit, orders, customers, and profit margin.
@@ -23,7 +23,7 @@ It allows users to explore business performance through interactive filters, KPI
 - Filtered dataset export as a CSV file.
 - Custom Streamlit theme.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -31,7 +31,7 @@ It allows users to explore business performance through interactive filters, KPI
 - Plotly
 - Git and GitHub
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Executive-BI-Dashboard/
@@ -53,7 +53,7 @@ The dataset contains sales transactions, customer information, product categorie
 
 Source: [Superstore Dataset on Kaggle](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
 
-## 🚀 Installation and Setup
+## Installation and Setup
 
 ### 1. Clone the repository
 
@@ -81,7 +81,7 @@ python -m streamlit run app.py
 
 The dashboard will open in your browser at the local Streamlit address.
 
-## 💡 Business Recommendations
+## Business Recommendations
 
 Based on the dataset's observed performance:
 
@@ -91,7 +91,7 @@ Based on the dataset's observed performance:
 
 3. **Build on strong product categories:** Technology and Office Supplies demonstrate stronger profitability than Furniture. Investigate their successful products and sales practices to identify opportunities for sustainable growth.
 
-## 🖼️ Dashboard Preview
+## Dashboard Preview
 
 ![Screenshot 346](Screenshots/Screenshot%20(346).png)
 
@@ -104,8 +104,3 @@ Based on the dataset's observed performance:
 ![Screenshot 350](Screenshots/Screenshot%20(350).png)
 
 ![Screenshot 351](Screenshots/Screenshot%20(351).png)
-
-
-## 👩‍💻 Author
-
-Developed as a Business Intelligence and Data Analysis project using Python and Streamlit.
